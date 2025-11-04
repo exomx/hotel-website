@@ -1,0 +1,6 @@
+# Git
+.git
+.gitignore
+
+# IDE and OS files
+.idea
